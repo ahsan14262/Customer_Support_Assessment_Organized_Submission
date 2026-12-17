@@ -1,0 +1,97 @@
+{
+  "analysis_summary": "The sample contains recurring payment, delivery, product quality, customer service, and account concerns. Payment and delivery complaints include several high-priority cases.",
+  "recurring_issues": [
+    {
+      "issue": "Payment/refund and unexpected charges",
+      "evidence_customer_ids": [
+        "C001",
+        "C006",
+        "C011",
+        "C019",
+        "C023"
+      ],
+      "management_note": "Review duplicate charge handling, refund status visibility, and cancelled-order billing."
+    },
+    {
+      "issue": "Delivery delays and missing parcels",
+      "evidence_customer_ids": [
+        "C002",
+        "C007",
+        "C012",
+        "C016",
+        "C020"
+      ],
+      "management_note": "Improve tracking accuracy and courier escalation."
+    },
+    {
+      "issue": "Product defects or missing components",
+      "evidence_customer_ids": [
+        "C003",
+        "C008",
+        "C013",
+        "C018",
+        "C022"
+      ],
+      "management_note": "Review quality checks, packaging, and replacement workflow."
+    }
+  ],
+  "three_critical_issues": [
+    {
+      "issue": "Payment errors, duplicate charges, and delayed refunds",
+      "priority": "High",
+      "evidence_customer_ids": [
+        "C001",
+        "C011",
+        "C023"
+      ]
+    },
+    {
+      "issue": "Late or missing deliveries",
+      "priority": "High",
+      "evidence_customer_ids": [
+        "C002",
+        "C016"
+      ]
+    },
+    {
+      "issue": "Unsafe or faulty products",
+      "priority": "High",
+      "evidence_customer_ids": [
+        "C003",
+        "C008"
+      ]
+    }
+  ],
+  "response_suggestions": [
+    {
+      "customer_id": "C001",
+      "draft": "We are sorry for the duplicate charge. We will check the transaction records and confirm the refund status. Please do not share full card details in this conversation."
+    },
+    {
+      "customer_id": "C016",
+      "draft": "We are sorry that your parcel is marked delivered but has not reached you. We will ask the delivery team to investigate and provide an update."
+    },
+    {
+      "customer_id": "C003",
+      "draft": "We are sorry the kettle arrived damaged. Please stop using it. Our team can review the order and guide you through the replacement or refund process."
+    }
+  ],
+  "customer_expectations": [
+    "Accurate order and payment information",
+    "Timely delivery updates",
+    "Safe products and fair replacement/refund handling",
+    "Consistent support responses"
+  ],
+  "recommendations": [
+    "Create a payment exception queue for duplicate charges, failed payments, and refunds.",
+    "Escalate parcels marked delivered but not received.",
+    "Track product defects by model and supplier.",
+    "Use a shared support knowledge base to reduce inconsistent answers.",
+    "Require human review before AI-generated messages are sent."
+  ],
+  "limitations": [
+    "This is a small, self-created sample dataset and may not represent real customer behaviour.",
+    "The analysis is based only on the complaint text supplied.",
+    "No transaction, courier, or product inspection records were provided."
+  ]
+}

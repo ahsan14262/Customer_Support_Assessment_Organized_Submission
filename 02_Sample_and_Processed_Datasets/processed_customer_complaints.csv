@@ -1,0 +1,25 @@
+customer_id,customer_name,query_category,complaint_priority,complaint_text,customer_rating,cleaned_complaint,python_category,python_priority,category_match,priority_match
+C001,Ayesha Khan,Payment,High,I was charged twice for the same order and the extra amount has not been refunded.,2,i was charged twice for the same order and the extra amount has not been refunded.,Payment,High,True,True
+C002,Bilal Ahmed,Delivery,High,My order is five days late and tracking has not changed.,1,my order is five days late and tracking has not changed.,Delivery,Moderate,True,False
+C003,Sara Malik,Product Defect,High,The electric kettle arrived with a cracked body and is unsafe to use.,1,the electric kettle arrived with a cracked body and is unsafe to use.,Product Defect,High,True,True
+C004,Usman Raza,Customer Service,Moderate,I contacted support twice but have not received a clear update.,2,i contacted support twice but have not received a clear update.,Customer Service,High,True,False
+C005,Hina Shah,Account,Low,I cannot update my profile picture in account settings.,3,i cannot update my profile picture in account settings.,Account,Moderate,True,False
+C006,Hamza Ali,Payment,Moderate,The payment page showed an error but my bank account was debited.,2,the payment page showed an error but my bank account was debited.,Payment,Moderate,True,True
+C007,Mariam Noor,Delivery,Moderate,The delivery was delayed by two days and I need an updated arrival date.,3,the delivery was delayed by two days and i need an updated arrival date.,Delivery,Moderate,True,True
+C008,Omar Farooq,Product Defect,High,The headphones stop working after a few minutes of use.,1,the headphones stop working after a few minutes of use.,Product Defect,Moderate,True,False
+C009,Zainab Iqbal,Customer Service,Low,Please tell me how to contact support during weekends.,4,please tell me how to contact support during weekends.,Customer Service,Moderate,True,False
+C010,Daniyal Sheikh,Account,Moderate,I am unable to reset my password because the reset email never arrives.,2,i am unable to reset my password because the reset email never arrives.,Account,Moderate,True,True
+C011,Fatima Javed,Payment,High,My refund was approved last week but the money is still missing.,1,my refund was approved last week but the money is still missing.,Payment,High,True,True
+C012,Ahmed Hassan,Delivery,Low,"The package arrived one day later than expected, but the item is fine.",4,"the package arrived one day later than expected, but the item is fine.",Delivery,Low,True,True
+C013,Noor Fatima,Product Defect,Moderate,One button on the delivered remote control is not responding.,3,one button on the delivered remote control is not responding.,Delivery,Moderate,False,True
+C014,Saad Qureshi,Customer Service,High,An agent closed my complaint without solving the issue and no one has followed up.,1,an agent closed my complaint without solving the issue and no one has followed up.,Customer Service,Moderate,True,False
+C015,Laiba Tariq,Payment,Low,I need a copy of the receipt for my recent purchase.,4,i need a copy of the receipt for my recent purchase.,Payment,Low,True,True
+C016,Taha Mahmood,Delivery,High,The parcel is marked delivered but I did not receive it.,1,the parcel is marked delivered but i did not receive it.,Delivery,Moderate,True,False
+C017,Iqra Siddiqui,Account,Low,How can I change the phone number linked to my account?,4,how can i change the phone number linked to my account?,Account,Low,True,True
+C018,Rayan Abbas,Product Defect,Moderate,The blender jar is missing from the product box.,3,the blender jar is missing from the product box.,Product Defect,High,True,False
+C019,Maha Aslam,Payment,Moderate,The discount was not applied to my invoice at checkout.,2,the discount was not applied to my invoice at checkout.,Payment,Moderate,True,True
+C020,Adeel Mir,Delivery,Moderate,The courier keeps rescheduling the delivery without explanation.,2,the courier keeps rescheduling the delivery without explanation.,Delivery,Moderate,True,True
+C021,Eman Khalid,Customer Service,Moderate,I have received different answers from two support representatives.,2,i have received different answers from two support representatives.,Customer Service,Moderate,True,True
+C022,Haris Butt,Product Defect,Low,The product box has a small dent but the product appears to work.,4,the product box has a small dent but the product appears to work.,Product Defect,Low,True,True
+C023,Anaya Rehman,Payment,High,I was charged for an order that I cancelled before dispatch.,1,i was charged for an order that i cancelled before dispatch.,Payment,High,True,True
+C024,Kashif Ilyas,Account,Moderate,My account is temporarily locked and the unlock instructions do not work.,2,my account is temporarily locked and the unlock instructions do not work.,Account,Moderate,True,True

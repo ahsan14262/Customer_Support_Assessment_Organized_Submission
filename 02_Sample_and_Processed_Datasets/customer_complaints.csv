@@ -1,0 +1,25 @@
+customer_id,customer_name,query_category,complaint_priority,complaint_text,customer_rating
+C001,Ayesha Khan,Payment,High,I was charged twice for the same order and the extra amount has not been refunded.,2
+C002,Bilal Ahmed,Delivery,High,My order is five days late and tracking has not changed.,1
+C003,Sara Malik,Product Defect,High,The electric kettle arrived with a cracked body and is unsafe to use.,1
+C004,Usman Raza,Customer Service,Moderate,I contacted support twice but have not received a clear update.,2
+C005,Hina Shah,Account,Low,I cannot update my profile picture in account settings.,3
+C006,Hamza Ali,Payment,Moderate,The payment page showed an error but my bank account was debited.,2
+C007,Mariam Noor,Delivery,Moderate,The delivery was delayed by two days and I need an updated arrival date.,3
+C008,Omar Farooq,Product Defect,High,The headphones stop working after a few minutes of use.,1
+C009,Zainab Iqbal,Customer Service,Low,Please tell me how to contact support during weekends.,4
+C010,Daniyal Sheikh,Account,Moderate,I am unable to reset my password because the reset email never arrives.,2
+C011,Fatima Javed,Payment,High,My refund was approved last week but the money is still missing.,1
+C012,Ahmed Hassan,Delivery,Low,"The package arrived one day later than expected, but the item is fine.",4
+C013,Noor Fatima,Product Defect,Moderate,One button on the delivered remote control is not responding.,3
+C014,Saad Qureshi,Customer Service,High,An agent closed my complaint without solving the issue and no one has followed up.,1
+C015,Laiba Tariq,Payment,Low,I need a copy of the receipt for my recent purchase.,4
+C016,Taha Mahmood,Delivery,High,The parcel is marked delivered but I did not receive it.,1
+C017,Iqra Siddiqui,Account,Low,How can I change the phone number linked to my account?,4
+C018,Rayan Abbas,Product Defect,Moderate,The blender jar is missing from the product box.,3
+C019,Maha Aslam,Payment,Moderate,The discount was not applied to my invoice at checkout.,2
+C020,Adeel Mir,Delivery,Moderate,The courier keeps rescheduling the delivery without explanation.,2
+C021,Eman Khalid,Customer Service,Moderate,I have received different answers from two support representatives.,2
+C022,Haris Butt,Product Defect,Low,The product box has a small dent but the product appears to work.,4
+C023,Anaya Rehman,Payment,High,I was charged for an order that I cancelled before dispatch.,1
+C024,Kashif Ilyas,Account,Moderate,My account is temporarily locked and the unlock instructions do not work.,2

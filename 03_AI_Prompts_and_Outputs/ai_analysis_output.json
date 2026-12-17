@@ -1,0 +1,281 @@
+{
+  "title": "AI Analysis Output \u2014 Customer Support and Issue Management",
+  "basis": "24 fictional customer complaint records supplied in data/customer_complaints.csv",
+  "record_level_classifications": [
+    {
+      "customer_id": "C001",
+      "category": "Payment",
+      "priority": "High",
+      "reason": "Duplicate charge; customer reports an extra charge remains unrefunded."
+    },
+    {
+      "customer_id": "C002",
+      "category": "Delivery",
+      "priority": "High",
+      "reason": "Order is five days late and tracking has not updated."
+    },
+    {
+      "customer_id": "C003",
+      "category": "Product Defect",
+      "priority": "High",
+      "reason": "Cracked kettle body creates a potential product-safety concern."
+    },
+    {
+      "customer_id": "C004",
+      "category": "Customer Service",
+      "priority": "Moderate",
+      "reason": "Repeated contacts have not produced a clear update."
+    },
+    {
+      "customer_id": "C005",
+      "category": "Account",
+      "priority": "Low",
+      "reason": "Profile-picture update issue; no urgency stated."
+    },
+    {
+      "customer_id": "C006",
+      "category": "Payment",
+      "priority": "High",
+      "reason": "Payment error followed by bank debit; transaction needs verification."
+    },
+    {
+      "customer_id": "C007",
+      "category": "Delivery",
+      "priority": "Moderate",
+      "reason": "Delivery is two days late and customer requests an ETA."
+    },
+    {
+      "customer_id": "C008",
+      "category": "Product Defect",
+      "priority": "High",
+      "reason": "Headphones stop working shortly after use."
+    },
+    {
+      "customer_id": "C009",
+      "category": "Customer Service",
+      "priority": "Low",
+      "reason": "General question about weekend support availability."
+    },
+    {
+      "customer_id": "C010",
+      "category": "Account",
+      "priority": "Moderate",
+      "reason": "Password reset email is not arriving."
+    },
+    {
+      "customer_id": "C011",
+      "category": "Payment",
+      "priority": "High",
+      "reason": "Approved refund has not appeared in customer's account."
+    },
+    {
+      "customer_id": "C012",
+      "category": "Delivery",
+      "priority": "Low",
+      "reason": "One-day delay; customer says item is fine."
+    },
+    {
+      "customer_id": "C013",
+      "category": "Product Defect",
+      "priority": "Moderate",
+      "reason": "A remote-control button is not responding."
+    },
+    {
+      "customer_id": "C014",
+      "category": "Customer Service",
+      "priority": "High",
+      "reason": "Complaint was closed without resolution or follow-up."
+    },
+    {
+      "customer_id": "C015",
+      "category": "Payment",
+      "priority": "Low",
+      "reason": "Customer requests a receipt copy."
+    },
+    {
+      "customer_id": "C016",
+      "category": "Delivery",
+      "priority": "High",
+      "reason": "Parcel is marked delivered but customer says it was not received."
+    },
+    {
+      "customer_id": "C017",
+      "category": "Account",
+      "priority": "Low",
+      "reason": "General request for instructions to change phone number."
+    },
+    {
+      "customer_id": "C018",
+      "category": "Product Defect",
+      "priority": "Moderate",
+      "reason": "A blender jar is missing from the box."
+    },
+    {
+      "customer_id": "C019",
+      "category": "Payment",
+      "priority": "Moderate",
+      "reason": "Discount was not applied to invoice."
+    },
+    {
+      "customer_id": "C020",
+      "category": "Delivery",
+      "priority": "Moderate",
+      "reason": "Courier repeatedly reschedules delivery without explanation."
+    },
+    {
+      "customer_id": "C021",
+      "category": "Customer Service",
+      "priority": "Moderate",
+      "reason": "Customer received inconsistent answers from representatives."
+    },
+    {
+      "customer_id": "C022",
+      "category": "Product Defect",
+      "priority": "Low",
+      "reason": "Packaging dent reported; product appears to work."
+    },
+    {
+      "customer_id": "C023",
+      "category": "Payment",
+      "priority": "High",
+      "reason": "Customer reports a charge for an order cancelled before dispatch."
+    },
+    {
+      "customer_id": "C024",
+      "category": "Account",
+      "priority": "Moderate",
+      "reason": "Account is locked and provided unlock instructions do not work."
+    }
+  ],
+  "recurring_concerns": [
+    {
+      "concern": "Payment, unexpected charges, and refunds",
+      "customer_ids": [
+        "C001",
+        "C006",
+        "C011",
+        "C015",
+        "C019",
+        "C023"
+      ],
+      "interpretation": "Several records concern payment processing, refunds, receipts, or discounts. The high-priority subset includes duplicate/unexpected charges and a pending refund."
+    },
+    {
+      "concern": "Delivery delays and delivery-status problems",
+      "customer_ids": [
+        "C002",
+        "C007",
+        "C012",
+        "C016",
+        "C020"
+      ],
+      "interpretation": "Customers report late deliveries, changing courier schedules, and a parcel marked delivered but not received."
+    },
+    {
+      "concern": "Product defects or missing parts",
+      "customer_ids": [
+        "C003",
+        "C008",
+        "C013",
+        "C018",
+        "C022"
+      ],
+      "interpretation": "Reports range from a potentially unsafe cracked kettle to malfunctioning items and missing components."
+    },
+    {
+      "concern": "Support communication and resolution",
+      "customer_ids": [
+        "C004",
+        "C009",
+        "C014",
+        "C021"
+      ],
+      "interpretation": "Some customers report unclear updates, inconsistent answers, or unresolved complaints."
+    },
+    {
+      "concern": "Account access and profile management",
+      "customer_ids": [
+        "C005",
+        "C010",
+        "C017",
+        "C024"
+      ],
+      "interpretation": "Issues include profile changes, password reset, phone-number changes, and a locked account."
+    }
+  ],
+  "three_critical_issue_areas": [
+    {
+      "issue": "Payment discrepancies and delayed refunds",
+      "priority": "High",
+      "customer_ids": [
+        "C001",
+        "C006",
+        "C011",
+        "C023"
+      ],
+      "recommended_action": "Verify payment gateway and ledger records; route duplicate charges, debits after errors, and pending refunds to a payment specialist."
+    },
+    {
+      "issue": "Missing or significantly delayed deliveries",
+      "priority": "High",
+      "customer_ids": [
+        "C002",
+        "C016"
+      ],
+      "recommended_action": "Check courier tracking and proof of delivery; escalate parcels marked delivered but not received."
+    },
+    {
+      "issue": "Faulty or potentially unsafe products",
+      "priority": "High",
+      "customer_ids": [
+        "C003",
+        "C008"
+      ],
+      "recommended_action": "Ask customers to stop using potentially unsafe items, verify product details, and follow the approved replacement/refund policy."
+    }
+  ],
+  "response_suggestions": [
+    {
+      "customer_id": "C001",
+      "draft": "We are sorry for the duplicate charge. We will review the transaction records and confirm the status of the extra charge. Please do not share your full card number or banking password with us."
+    },
+    {
+      "customer_id": "C016",
+      "draft": "We are sorry that your parcel is marked as delivered but you have not received it. We will ask our delivery team to investigate the delivery status and provide an update."
+    },
+    {
+      "customer_id": "C003",
+      "draft": "We are sorry that your kettle arrived with a cracked body. Please stop using it. Our support team can review your order and explain the available next steps under the applicable policy."
+    },
+    {
+      "customer_id": "C014",
+      "draft": "We apologize that your complaint was closed without resolving the issue. We will review the previous interaction and arrange a follow-up from the support team."
+    }
+  ],
+  "customer_expectations": [
+    "Correct payment and refund handling",
+    "Reliable delivery information and timely updates",
+    "Products that arrive safely and work as expected",
+    "Consistent communication and clear complaint ownership",
+    "Accessible account recovery and profile-management support"
+  ],
+  "recommendations": [
+    "Create a payment exception queue for duplicate charges, failed-payment debits, cancelled-order charges, and delayed refunds.",
+    "Escalate delivery cases with stale tracking or delivered-but-not-received status.",
+    "Track product defects and missing components by product and supplier.",
+    "Use a shared knowledge base and ticket history so agents provide consistent answers.",
+    "Require human review and policy checks before sending AI-drafted responses.",
+    "Monitor complaint categories and priorities over a larger, real, privacy-protected dataset."
+  ],
+  "validation_notes": [
+    "Each AI classification was checked against the corresponding complaint text and the provided category/priority fields.",
+    "The AI output is an interpretation of the supplied text, not verification of payment, courier, or product records.",
+    "A small fictional dataset cannot establish company-wide trends or root causes.",
+    "Priority labels should be confirmed by a human agent using the organization's escalation policy."
+  ],
+  "limitations": [
+    "No order database, payment ledger, courier proof-of-delivery, or product inspection evidence was supplied.",
+    "Customer names were excluded from this AI output; customer IDs are used for traceability.",
+    "The output should be treated as assessment analysis and not as a real operational decision."
+  ]
+}
